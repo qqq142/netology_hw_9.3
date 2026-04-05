@@ -27,12 +27,12 @@ int main()
     int arr[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
     int size = sizeof(arr) / sizeof(arr[0]);
 
-    std::cout << "Äî ôóíêöèè reverse: ";
+    std::cout << "Ð”Ð¾ Ñ„ÑƒÐ½ÐºÑ†Ð¸Ð¸ reverse: ";
     print(arr, size);
 
     reverse(arr, size);
 
-    std::cout << "Ïîñëå ôóíêöèè reverse: ";
+    std::cout << "ÐŸÐ¾ÑÐ»Ðµ Ñ„ÑƒÐ½ÐºÑ†Ð¸Ð¸ reverse: ";
     print(arr, size);
 
     return 0;
